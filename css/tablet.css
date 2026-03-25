@@ -1,0 +1,29 @@
+@media screen and (max-width: 1023px) {
+  .container-row {
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+
+  .project-row {
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+  }
+
+  .nav-bar img {
+    display: none;
+  }
+
+  .muctieu-row {
+    margin: 0;
+    padding: 0 15px;
+  }
+
+  .box-item {
+    display: block;
+  }
+
+  .box-item img {
+    margin-bottom: 15px;
+    width: 100%;
+  }
+}
